@@ -80,6 +80,11 @@ score cut-offs, spike limits). Edit the file, no code changes needed.
   checks on (see `examples/brief-2026-12-10.md`).
 - Unit tests: 6/6 pass, no network needed.
 
+## Demo video
+
+70-second demo (no audio, slides): [`video/demo.mp4`](video/demo.mp4)
+— built with Remotion, source in `video/` (`npm run` via `npx remotion render ScoutDemo demo.mp4`).
+
 ## Screenshots
 
 Live Tier B run, 10 Dec 2026:
